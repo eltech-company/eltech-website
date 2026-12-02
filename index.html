@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Eltech</title>
+    <meta name="description" content="주식회사 엘텍" />
+    <meta name="keywords" content="주식회사 엘텍, 환경(수질)센서, 광센서, 모터(진동)센서, 수위센서, 이산화탄소 흡착 등 관련 제품 및 연구 개발" />
+    <meta name="author" content="주식회사 엘텍" />
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" />
+    <!-- user-scalable 을 사용하지 않는 디바이스를 위해, maximun-scale/minimum-scale 설정을 하는 것입니다-->
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+
+    <!-- Open Graph (Facebook, Linkedin) -->
+    <!-- https://ourcodeworld.com/public-media/articles/articleocw-56d1a6901b773.png -->
+    <meta propery="og:type" content="website" />
+    <!-- https://ogp.me/#types -->
+    <meta property="og:title" content="주식회사 엘텍" />
+    <meta property="og:description" content="주식회사 엘텍, 환경(수질)센서, 광센서, 모터(진동)센서, 수위센서, 이산화탄소 흡착 등 관련 제품 및 연구 개발" />
+    <meta property="og:image" content="img/eltech-mark.png" />
+    <meta property="og:url" content="https://www.eltech.kr" />
+    <meta property="og:site_name" content="주식회사 엘텍" />
+
+    <!-- twitter card (Twitter) -->
+    <!-- https://csharpcorner-mindcrackerinc.netdna-ssl.com/article/twitter-cards-implementation-with-websites/Images/summary_card_tweet.png -->
+    <meta name="twitter:card" content="summary" />
+    <!-- card 종류: summary, photo, player -->
+    <meta name="twitter:title" content="주식회사 엘텍" />
+    <meta name="twitter:description" content="주식회사 엘텍, 환경(수질)센서, 광센서, 모터(진동)센서, 수위센서, 이산화탄소 흡착 등 관련 제품 및 연구 개발" />
+    <meta name="twitter:image" content="img/eltech-mark.png" />
+    <meta name="twitter:url" content="https://www.eltech.kr" />
+    <meta name="twitter:creator" content="주식회사 엘텍" />
+
+    <!-- 일반적인 fabicon 설정 -->
+    <link rel="icon" href="img/eltech.ico" />
+    <!-- 아이폰용 fabicon 설정 -->
+    <link rel="apple-touch-icon" href="img/eltech.ico" />
+    <!-- 인터넷 익스플러오용 fabicon 설정-->
+    <link rel="short icon" type="image/x-icon" href="img/eltech.ico" />
+
+    <!-- CSS Reset(1), 아이콘 폰트, 웹페이지 사용폰트, style.css -->
+    <link rel="stylesheet" href="css/nomalize.css" />
+    <!-- https://fontawesome.com/start -->
+    <script src="https://kit.fontawesome.com/f1def33959.js" crossorigin="anonymous"></script>
+    <!-- Spoca Han Sans Neo: https://spoqa.github.io/spoqa-han-sans/ko-KR/ -->
+    <link href="//spoqa.github.io/spoqa-han-sans/css/SpoqaHanSansNeo.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  </head>
+  <body>
+    <!-- CSS class naming (BEM 명명규칙: Block Element Modifier 순으로 작성)
+    __ : ~ 의 하위 요소를(속해있는) 나타냄
+    -- : ~ 의 상태를 나타냄(수정한다 라는 느낌)
+    - : 단어와 단어사이는 하이픈 (BlueBox X, blueBox X, blue_box X, blue-box O)
+    예를 들어, box-container__title--blue 와 같이 작성할 수 있음 (참고로만 알아두면 됨)
+    -->
+
+    <!-- 항상 화면을 100% 로 사용하면, 와이드 스크린에서 웹페이지가 기대와 달리 보일 수 있음 -->
+
+    <!-- header 에 상단 메뉴까지 넣을 예정 -->
+    <!-- 전체 layout 는 시멘틱 태그로 구성하고,
+      각 layout component 는 width를 100% 로 하되,
+      해당 component 에 들어가는 요소들은 특정 가로 사이즈 이상에서는 특정 사이즈로 가운데에 정렬되도록,
+      inner 클래스로 감싸주기로 함
+      각 하부 요소 배치를 위해서는 각 layout 별 container 로 정의해주기로 함
+    -->
+    <header>
+      <div class="inner">
+        <div class="head-container">
+          <div class="left-group">
+            <img src="img/eltech-1.jpg" class="head-image" />
+            <img src="img/eltech-2.jpg" class="head-brand" />
+        </div>
+          <div class="head-blog"></a></div>
+          <div class="head-blog"><a href="#roadmap-title_사업영역">사업영역</a></div>
+          <div class="head-blog"><a href="#roadmap-title_연구개발">연구개발</a></div>
+          <div class="head-blog"><a href="#roadmap-title_인증/특허">인증/특허</a></div>
+          <div class="head-blog"><a href="#roadmap-title_오시는길">오시는길</a></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 메인 이미지 섹션 -->
+    <section class="main">          
+      <div class="main-container">
+        <div class="inner">
+          <div class="title-container">
+            <div class="title">창조적인 스마트 기술로</div>
+            <div class="title">인류와 환경복지를 선도하는 기업</div>
+            <div class="message">
+              인간의 지속 가능한 미래와 공동체적 가치를 바탕으로<br />
+              환경 복지 증진에 기여하는<br />
+              다양한 환경 관련 제품을 개발, 생산하고 있습니다.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="inner">
+        <div class="roadmap-container">
+          <div class="roadmap-title-container" id="roadmap-title_사업영역">
+            <div class="roadmap-title">사업영역</div>
+          </div>
+          <ul class="class-list">
+            <li class="class-card">
+                <img src="img/WQ Sensor.jpg" class="class-image" />
+                <div class="class-container">
+                  <div class="class-skill">
+                    <div class="class-format">수온 및 용존산소(DO) 모니터링 시스템</div>
+                  </div>
+                  <div class="class-desc">
+                    <div class="class-title">실시간 수온 및 용존산소(광학방식) 측정</div>
+                    <div class="class-title">유무선 통신 데이터 확인</div>
+                    <div class="class-title">장시간 높은 안정성, 독립 전원(태양광)</div>
+                    <div class="class-title">실시간 원격 모니터링 </div>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="class-card">
+                <img src="img/Motor sensor.jpg" class="class-image" />
+                <div class="class-container">
+                  <div class="class-skill">
+                    <div class="class-format">모터(진동) 측정 및 모니터링 시스템</div>
+                  </div>
+                  <div class="class-desc">
+                    <div class="class-title">기계/장비 부착 측정 모니터링</div>
+                    <div class="class-title">AI 알고리즘: 고장 예지 보전</div>
+                    <div class="class-title">장비 손상 및 Shut down 문제 해결로 비용 절감</div>
+                    <div class="class-title">회전기계, 공조/배수, 로봇, 공작기계 등</div>
+                  </div>
+                </div>
+              </a>
+            </li>
+              <li class="class-card">
+                <img src="img/smart pharm.jpg" class="class-image" />
+                <div class="class-container">
+                  <div class="class-skill">
+                    <div class="class-format">스마트팜 '팜두레'</div>
+                  </div>
+                  <div class="class-desc">
+                    <div class="class-title">저비용/고효율 보급형 스마트팜</div>
+                    <div class="class-title">생육환경 정보센서 통합모듈</div>
+                    <div class="class-title">영양공급 정보센서 통합모듈</div>
+                    <div class="class-title">실시간 모지터링 시스템</div>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="class-card">
+                <img src="img/airpods.jpg" class="class-image" />
+                <div class="class-container">
+                  <div class="class-skill">
+                    <div class="class-format">에어팟 리퍼 서비스 </div>
+                  </div>
+                  <div class="class-desc">
+                    <div class="class-title">에어팟 리퍼 제품 판매</div>
+                    <div class="class-title">합리적 가격, 3개월 제품 보증</div>
+                    <div class="class-title">새 배터리 동일한 성능, 멸균 등</div>
+                  </div>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    
+    <section>
+      <div class="inner">
+        <div class="roadmap-container">
+          <div class="roadmap-title-container" id="roadmap-title_연구개발">
+            <div class="roadmap-title">연구개발</div>
+          </div>
+          <div class="rnd-image"> 
+            <ul class="class-list-1"> 
+              <li class="class-card-1">
+                <img src="img/CO2.jpg" class="class-image-1" />
+              </li>
+              <li class="class-card-1">
+                <div class="class-container">
+                  <div class="class-skill">
+                    <div class="class-formatrnd-1">이산화탄소 흡착 물질</div>
+                  </div>
+                  <div class="class-desc">
+                    <div class="class-titlernd-1">이산화탄소 흡착공정: 물리적/화학적 흡착</div>
+                    <div class="class-titlernd-1">흡착/탈착 공정 반복 수행</div>
+                    <div class="class-titlernd-1">낮은 에너지 소모, 재사용, 친환경 공정</div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+            <ul class="class-list-1">
+              <li class="class-card">
+                <div class="class-container">
+                  <div class="class-skill">
+                    <div class="class-formatrnd">수위측정 모니터링 시스템 및 AI 예측 모델</div>
+                  </div>
+                  <div class="class-desc">
+                    <div class="class-titlernd">홍수 재난 안전 예방, 경보 알림</div>
+                    <div class="class-titlernd">수위측정, LTE/GPS, 태양광</div>
+                    <div class="class-titlernd">도심 저지대, 소형하천, 지하터널, 지하주차 등</div>
+                  </div>
+                </div>
+              </li>  
+              <li class="class-card">
+                <img src="img/wls.jpg" class="class-image" />
+              </li>
+            </ul>
+            <ul class="class-list-1"> 
+              <li class="class-card-1">
+                <img src="img/os2.jpg" class="class-image-1" />
+              </li>
+              <li class="class-card-1">
+                <div class="class-container">
+                  <div class="class-skill">
+                    <div class="class-formatrnd-1">광응용 및 광센서</div>
+                  </div>
+                  <div class="class-desc">
+                    <div class="class-titlernd-1">FBG 센서, 압력/팽창/수축 측정</div>
+                    <div class="class-titlernd-1">광센서 형광물질 및 유•무기 기능성 물질</div>
+                    <div class="class-titlernd-1">실란계열 광학멤브레인</div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="inner">
+        <div class="roadmap-container">
+          <div class="roadmap-title-container" id="roadmap-title_인증/특허">
+            <div class="roadmap-title">인증/특허</div>
+          </div>
+          <ul class="class-form">
+            <li class="class-certification">
+                <img src="img/c1.jpg" class="class-detail" />
+                </a>
+            </li>
+            <li class="class-certification">
+                <img src="img/c2.jpg" class="class-detail" />
+                </a>
+            </li>
+            <li class="class-certification">
+                <img src="img/c3.jpg" class="class-detail" />
+                </a>
+            </li>
+            <li class="class-certification">
+                <img src="img/c4.jpg" class="class-detail" />
+                </a>
+            </li>
+            <li class="class-certification">
+                <img src="img/c5.jpg" class="class-detail" />
+                </a>
+            </li>
+            <li class="class-certification">
+                <img src="img/c6.jpg" class="class-detail" />
+                </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="inner">
+        <div class="roadmap-container">
+          <div class="roadmap-title-container" id="roadmap-title_오시는길">
+            <div class="roadmap-title">오시는길</div>
+          </div>
+        </div>
+        <div class="roadmap-location">
+          <div class="roadmap-position">광주광역시 북구 첨단벤처로124, B2동 205호</div>
+        </div>
+        <div class="box-info">
+          <div class="info-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>062-972-8740</span>
+          </div>  
+          <div class="info-item">
+            <i class="fa-solid fa-fax"></i>
+            <span>0508-914-2217</span>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>eltehch77@daum.net</span>
+          </div>
+          <div></div>
+        </div>
+      </div>
+    </section>
+    <!-- footer -->
+    <footer>
+      <div class="inner">
+        <div class="footer-copyright">Copyright © All rights reserved.</div>
+      </div>
+    </footer>
+    <a id="backtotop"></a>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/6.24.0/babel.js"></script>
+    <script type="text/babel" src="js/main.js"></script>
+    <script type="text/babel" src="js/comm.js"></script>
+  </body>
+</html>
